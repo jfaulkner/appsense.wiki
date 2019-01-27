@@ -1,0 +1,1 @@
+The aim of this project is to create a platform consisting of a collection of sensors attached to a raspberry pi as the payload for a weather balloon.
